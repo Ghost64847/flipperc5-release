@@ -1,0 +1,542 @@
+{
+  "name": "flipperc5-release",
+  "version": "2.0.0-alpha.13",
+  "generated_at": "2026-12-01T15:05:54Z",
+  "files": [
+    {
+      "path": "apps/Bluetooth/ble_spam.fap",
+      "size": 86792,
+      "sha256": "5c677d6a1b8f98239e41cacca9e9374b2b21a0c5a07a35b5c712529a3d91df29"
+    },
+    {
+      "path": "apps/Bluetooth/findmy.fap",
+      "size": 30820,
+      "sha256": "43401eae28409e27d3b574c4ca46e47b8c9ebb94509a16cb84bdeeed91ab86a5"
+    },
+    {
+      "path": "apps/Debug/battery_test.fap",
+      "size": 4628,
+      "sha256": "d8cce74b56b974280539d66d87804eb57af61e1ac6668690fc13ef964b58e943"
+    },
+    {
+      "path": "apps/Debug/blink_test.fap",
+      "size": 4312,
+      "sha256": "eee14dde166269adafb5a6abe8231e6f32d11c552761a108ffa9395fcf65c0d6"
+    },
+    {
+      "path": "apps/Debug/bt_debug.fap",
+      "size": 18416,
+      "sha256": "5e9f9aa584f5a20fe9c896c10e5a508c9de2214ac52c9c646031b6007f85442a"
+    },
+    {
+      "path": "apps/Debug/crash_test.fap",
+      "size": 4732,
+      "sha256": "8491130be64ce6987264cb21dcde2371dded5dd933a7c4d57de6381ef6256c72"
+    },
+    {
+      "path": "apps/Debug/direct_draw.fap",
+      "size": 3084,
+      "sha256": "33088e22f60ffa68b16627f1a8368a729949d3a4aa05f9058e7d37d9c4c9b266"
+    },
+    {
+      "path": "apps/Debug/display_test.fap",
+      "size": 10356,
+      "sha256": "985b2a6c6731a1f67decc641afb8ca50bfa0b1c2a3e83ae1bb19927f9adfea44"
+    },
+    {
+      "path": "apps/Debug/file_browser_test.fap",
+      "size": 6664,
+      "sha256": "b89414743eb90b3f6646dbc4cd6534bea8379583cad99e1586762e13458e518f"
+    },
+    {
+      "path": "apps/Debug/infrared_test.fap",
+      "size": 2084,
+      "sha256": "a406fe3acea7700b95dbe7351d9ec13afd1cfe1403cba4fa9161320bb5568fa4"
+    },
+    {
+      "path": "apps/Debug/keypad_test.fap",
+      "size": 4504,
+      "sha256": "16f28709fb7c1fd1d80cb8a951039e8a1c9bdb185e1bb235108b3f8d29de4c5e"
+    },
+    {
+      "path": "apps/Debug/loader_chaining_a.fap",
+      "size": 5812,
+      "sha256": "bba205679c6db5f9a1e05c791c0412427bcc0679f8a6d8f48a144d085f6da534"
+    },
+    {
+      "path": "apps/Debug/loader_chaining_b.fap",
+      "size": 2732,
+      "sha256": "6d828d5e8878c6e225c994999b8d209f5eb4d6ccb3e7f93a15b2b6e0d0ad5d11"
+    },
+    {
+      "path": "apps/Debug/locale_test.fap",
+      "size": 3848,
+      "sha256": "5ea425bb855665da5069681cf2c538f7b2cd41a9d095c52cfd02b124c5224968"
+    },
+    {
+      "path": "apps/Debug/rpc_debug.fap",
+      "size": 13500,
+      "sha256": "e2e20c956ad8bb1a90b8376fdad1ffe4653cb8e6022f74b90326f1876b0d928a"
+    },
+    {
+      "path": "apps/Debug/text_box_element_test.fap",
+      "size": 3728,
+      "sha256": "14454912a75add70bf3b72b5c04477f873064b59eb361b0cbb525b1cdaed773f"
+    },
+    {
+      "path": "apps/Debug/text_box_view_test.fap",
+      "size": 10292,
+      "sha256": "08e84632f0bb0cec8cc520fc72ec7a83632397c9398740415fe4843e1c0dc4f2"
+    },
+    {
+      "path": "apps/Debug/uart_echo.fap",
+      "size": 7492,
+      "sha256": "73d3ae79fdd2f3406a36690f689622ab9d3245b24bf5ab247f095005de21649c"
+    },
+    {
+      "path": "apps/Debug/vibro_test.fap",
+      "size": 3488,
+      "sha256": "0a225dfdb027af7886338c118745240a12eb0b65bc09808d4952f5d6c4392021"
+    },
+    {
+      "path": "apps/Examples/example_adc.fap",
+      "size": 5220,
+      "sha256": "d6774115fc3b58d46b0dd3b23ec72515b953d1e868a0c7ba1c76013a2c07c7ef"
+    },
+    {
+      "path": "apps/Examples/example_advanced_plugins.fap",
+      "size": 5108,
+      "sha256": "c9c5041b8515ba8cb9866145cb9172d4dcae8848b744739874772217c50ff559"
+    },
+    {
+      "path": "apps/Examples/example_apps_assets.fap",
+      "size": 3052,
+      "sha256": "1468697255cc0a62bbb135d556cf88d8bedcb6fdb1af54ac9edd32e078cfb479"
+    },
+    {
+      "path": "apps/Examples/example_apps_data.fap",
+      "size": 1952,
+      "sha256": "f146652e271baeb178a14f380349f9ef40b979e215bffa2501eea4caeddbd31b"
+    },
+    {
+      "path": "apps/Examples/example_ble_beacon.fap",
+      "size": 10572,
+      "sha256": "81eda02e4115d143b877ee496f2394abfb6e4ce9e73b3ddbf6479c8303ea781a"
+    },
+    {
+      "path": "apps/Examples/example_custom_font.fap",
+      "size": 4344,
+      "sha256": "411626923444f24190d9f80bce2e6bfefb7c3e26a075722e2a91091f860523f8"
+    },
+    {
+      "path": "apps/Examples/example_date_time_input.fap",
+      "size": 6400,
+      "sha256": "b54d6f5c61fe705acb7fe8cebf32ec2566b5a013b6e0acef7404d525dacf7b88"
+    },
+    {
+      "path": "apps/Examples/example_event_loop_event_flags.fap",
+      "size": 4000,
+      "sha256": "d192e9588dc19e6917579787a82409167c19f2d34a38aab8c7fb7bdd9b3530ef"
+    },
+    {
+      "path": "apps/Examples/example_event_loop_multi.fap",
+      "size": 6844,
+      "sha256": "f78134a23fa5a51d6d2e59e1cf0d3fae37ada265cdfba864fe78a317579769d3"
+    },
+    {
+      "path": "apps/Examples/example_event_loop_mutex.fap",
+      "size": 3348,
+      "sha256": "6e0a4bc80dae123c0da7e1f3af0e71561a5564b0c46f91330ad4b35ec9932d67"
+    },
+    {
+      "path": "apps/Examples/example_event_loop_stream_buffer.fap",
+      "size": 3432,
+      "sha256": "8e1a9292034e7ec5b2882ea72cfdda09ece52cbae2e906546a9361f108c72733"
+    },
+    {
+      "path": "apps/Examples/example_event_loop_timer.fap",
+      "size": 2120,
+      "sha256": "946126b9bdaac4505e042f1bf1d308422707521dddb6bd43d4f6c08bb043c887"
+    },
+    {
+      "path": "apps/Examples/example_idf_api.fap",
+      "size": 3620,
+      "sha256": "662467ebf0d377062760fd15e5e8407d63755abfd1694f85077993204fed2c9b"
+    },
+    {
+      "path": "apps/Examples/example_images.fap",
+      "size": 2956,
+      "sha256": "09ef1eeb094c43412ff407355b982800ed591fd056e249588dc236ef6689f2fa"
+    },
+    {
+      "path": "apps/Examples/example_number_input.fap",
+      "size": 7276,
+      "sha256": "a6a795d249737e7276b9ad0da2dc426fab8c2ac3541ca3c702034d84cf948d09"
+    },
+    {
+      "path": "apps/Examples/example_plugins.fap",
+      "size": 4628,
+      "sha256": "6637a6b7de5712247e0d28eeb2f348d48686c663c8afba01ce6140ab5b27a340"
+    },
+    {
+      "path": "apps/Examples/example_plugins_multi.fap",
+      "size": 5628,
+      "sha256": "231510e807c9268b2c8f2ab182bf721b4e51707bfe175080bcc2cd0676447b4d"
+    },
+    {
+      "path": "apps/Examples/example_view_dispatcher.fap",
+      "size": 3688,
+      "sha256": "a23d59bbcdccbe3f5d53ee90790e541db3ea36d0d38453852ee4139ec525380c"
+    },
+    {
+      "path": "apps/Examples/example_view_holder.fap",
+      "size": 2240,
+      "sha256": "5c2d3dbf67aaa3e7034a6e2213c72bd52c366e17e25e964f1b76b276c2bfef87"
+    },
+    {
+      "path": "apps/Games/asteroids.fap",
+      "size": 15040,
+      "sha256": "9cdf72a9759e57957e646835b46f4b8b883264893bc77222b9e25a3bbf60d6ad"
+    },
+    {
+      "path": "apps/Games/blackjack.fap",
+      "size": 40628,
+      "sha256": "147031bf0701b4d099162d7242c82c03ef1d514a7497c10cd8cb9c2cb60884ba"
+    },
+    {
+      "path": "apps/Games/dice_app.fap",
+      "size": 22404,
+      "sha256": "1e16672bb0a5a908eedb616e4ded3cc80895034c19b32c01285f09491947c077"
+    },
+    {
+      "path": "apps/Games/doom.fap",
+      "size": 714268,
+      "sha256": "698879f79c49b5aa3076398056f1cfd634ba8cef6d1999b07a700b8574b868e5"
+    },
+    {
+      "path": "apps/Games/flipper_pong.fap",
+      "size": 4268,
+      "sha256": "7f94d9beffed0b612ccd7912225927cf00326a5d2e8d0515062360695454920e"
+    },
+    {
+      "path": "apps/Games/game15.fap",
+      "size": 12392,
+      "sha256": "764624b7a3a96012bcb92a293a0675e6c2528c72fa50017c1063beb29d984601"
+    },
+    {
+      "path": "apps/Games/roulette.fap",
+      "size": 12652,
+      "sha256": "aace4b2f6dfd2077d7a6eac2500fd4e01561acbd3412f140a24896b6f5231aa8"
+    },
+    {
+      "path": "apps/Games/snake20.fap",
+      "size": 10596,
+      "sha256": "262526dc13294b77ab7b23ea682f627477cc537134a02e446b5533a93cc96856"
+    },
+    {
+      "path": "apps/Games/snake_game.fap",
+      "size": 5900,
+      "sha256": "43fe5737e5cec62831e1dcc78cfa0f4032f2f3990e1f7d5816ff09ead57fb8ca"
+    },
+    {
+      "path": "apps/Games/tetris.fap",
+      "size": 6740,
+      "sha256": "d5d823a4a07fae15c964256dabbb2d2baa425135efd40bbdf43074095951d7c2"
+    },
+    {
+      "path": "apps/Games/texas_holdem.fap",
+      "size": 5544,
+      "sha256": "de69833092067a48dad815a8cc3b1d0ce3bde09fdb8246d7ec885bacb260e15f"
+    },
+    {
+      "path": "apps/Games/wolf3d.fap",
+      "size": 390280,
+      "sha256": "f748a2188d5ebe49ce91013c34961d64cfa21640360bec513d0a21fe390f35c6"
+    },
+    {
+      "path": "apps/Infrared/flipper_xremote.fap",
+      "size": 118732,
+      "sha256": "c55e356032fc0d8f544564652042d08e8256527b5ba9b74f227dc695a7bae270"
+    },
+    {
+      "path": "apps/Infrared/infrared.fap",
+      "size": 189936,
+      "sha256": "2975a9a1d9cc49348337c5cf0afa7feee1817712021733999053b399a76a8270"
+    },
+    {
+      "path": "apps/Infrared/ir_intervalometer.fap",
+      "size": 45284,
+      "sha256": "4be5f35b11e03564f2a4d7a34e09a993fc799983b617666d91a9d15c574c5595"
+    },
+    {
+      "path": "apps/Infrared/ir_remote.fap",
+      "size": 66980,
+      "sha256": "2f7040a3cec6edc68bc983646a9ba6dc42a3605f7b2003a332b9cf2648469420"
+    },
+    {
+      "path": "apps/Infrared/ir_scope.fap",
+      "size": 38544,
+      "sha256": "54ecce017e1dbaf89c79b482a511e501af7e94d7f12406ff8421ff8353f0f6d0"
+    },
+    {
+      "path": "apps/Infrared/xremote.fap",
+      "size": 128472,
+      "sha256": "216ada333b851b3d36bd8bd231639ae5ce3e01f8ae03588b01d42344b0b54047"
+    },
+    {
+      "path": "apps/Misc/cli_loader.fap",
+      "size": 7064,
+      "sha256": "323789911f96244af10a27078a291d0041f62e59b84b6a576ba64d56fcbf6159"
+    },
+    {
+      "path": "apps/Tests/test_args.fap",
+      "size": 19332,
+      "sha256": "9f86b1080e946f6b4e99b47d8b72de038aa81914c71cf9dd5393068734dc5805"
+    },
+    {
+      "path": "apps/Tests/test_bit_lib.fap",
+      "size": 85348,
+      "sha256": "814e9b6f9ce49b212ac260807193d1923414f1a7979cd796db9600fa51ed9f62"
+    },
+    {
+      "path": "apps/Tests/test_compress.fap",
+      "size": 15580,
+      "sha256": "d907dd5dbe173215d86d5e235db8086798994d2bd95991e09eda7023753087a2"
+    },
+    {
+      "path": "apps/Tests/test_datetime.fap",
+      "size": 21940,
+      "sha256": "f9c5c03d46be4bae56621f33755a21e32d0bb39ee8d66333eb07526bf7d46a09"
+    },
+    {
+      "path": "apps/Tests/test_dialogs_file_browser_options.fap",
+      "size": 4392,
+      "sha256": "b7fb0b3b9ed04882dc6acf09237d2646efdd07ce84ae4dfb88fa8a42ebef03c2"
+    },
+    {
+      "path": "apps/Tests/test_dirwalk.fap",
+      "size": 20300,
+      "sha256": "807f83222672de19ac2039a22229701058ffc10194b22c355511dd34d91e12a5"
+    },
+    {
+      "path": "apps/Tests/test_flipper_format.fap",
+      "size": 30936,
+      "sha256": "a2b64c3fe844a98e4d2b6741fe6c46033253d7ab792f93fdbca62c34716e1aae"
+    },
+    {
+      "path": "apps/Tests/test_flipper_format_string.fap",
+      "size": 50880,
+      "sha256": "77d8da102143717ef9e7cb4ac0a21a5725fa01371b1f7d81eed602223469e86f"
+    },
+    {
+      "path": "apps/Tests/test_float_tools.fap",
+      "size": 10228,
+      "sha256": "d2c384f652de007d408ec986d3b080078220685f8be33b503ca0293692718aed"
+    },
+    {
+      "path": "apps/Tests/test_furi.fap",
+      "size": 34400,
+      "sha256": "420df09c89b415570471e0bb1d3b0808cff38a9c74072a9275d4b08bf6dcad8f"
+    },
+    {
+      "path": "apps/Tests/test_furi_string.fap",
+      "size": 44140,
+      "sha256": "bbca3484392cf3389bb3eab267bb4d1494cfbf85a0d6c0da90f747955d240284"
+    },
+    {
+      "path": "apps/Tests/test_notification.fap",
+      "size": 23240,
+      "sha256": "e0a8f1da5d9af475cb530c32419b33b9b64d62b1a98b6a906f284983bd75b79d"
+    },
+    {
+      "path": "apps/Tests/test_pipe.fap",
+      "size": 9080,
+      "sha256": "c25b115470e3774458f4162a59df0a0f92f6190bb74ff1393389066394b83423"
+    },
+    {
+      "path": "apps/Tests/test_storage.fap",
+      "size": 47628,
+      "sha256": "07b40e4db5b8cae961f35bd5f84752effbaa6945b48314a5054a270e1a8c76ce"
+    },
+    {
+      "path": "apps/Tests/test_stream.fap",
+      "size": 69680,
+      "sha256": "5fee57c1112490cfea506f5375d6ca374d5d0e496b4b7d977695d37a07313565"
+    },
+    {
+      "path": "apps/Tests/test_strint.fap",
+      "size": 16756,
+      "sha256": "d9c7477b1470b325104ae43f9ad210fbc7df8dccc9f7fc62271cbe5f09b3665a"
+    },
+    {
+      "path": "apps/Tests/test_varint.fap",
+      "size": 9676,
+      "sha256": "4815b2da74f8e445eb03bfbb2fc7e090482158002bd9643f94e2e1dcc557282c"
+    },
+    {
+      "path": "apps/WiFi/wlan.fap",
+      "size": 453212,
+      "sha256": "8c7fab87eb21b6579093aab50aa9a7ac09481954f8e9d56170d4695395197826"
+    },
+    {
+      "path": "fal/cli_hello_world.fal",
+      "size": 1424,
+      "sha256": "4c45e434cf7b1949baacad616f9bbb03526f8bab2da6bd8facd79e7d1d205b7e"
+    },
+    {
+      "path": "fal/cli_ir.fal",
+      "size": 78756,
+      "sha256": "f49c372aceb2e28d709bef11e3afa5731bfb37ab8e5702ffa6d0c9c9bae5c5e7"
+    },
+    {
+      "path": "fal/cli_neofetch.fal",
+      "size": 6304,
+      "sha256": "59a5c88f01b01681a37c4d8e3bb5a6e7a59ee3505811e773e2a71e6b65bfba5c"
+    },
+    {
+      "path": "fal/cli_subshell_demo.fal",
+      "size": 2744,
+      "sha256": "a3e142fa7707709f379762cb682fce08c0088187bfd10b2603f5bf7e421494c1"
+    },
+    {
+      "path": "fal/js_blebeacon.fal",
+      "size": 6928,
+      "sha256": "124c51c15965c7c94126fb98f428b601e853030bdba549f4dd481f30c14f5d47"
+    },
+    {
+      "path": "fal/js_event_loop.fal",
+      "size": 15932,
+      "sha256": "e511ffb0a6ae347120f570c2f3a5043d2013bdc54271b2a97db29aced5e77c09"
+    },
+    {
+      "path": "fal/js_gui.fal",
+      "size": 14388,
+      "sha256": "447e5ad5b556c46125a697a4701c78b62a068bb8f0869e836ebb98eb97be6d2a"
+    },
+    {
+      "path": "fal/js_gui__button_menu.fal",
+      "size": 4988,
+      "sha256": "acd9090809b46634c63c39e3dc092be6733b823df35a833f2ef66ec787c43bb5"
+    },
+    {
+      "path": "fal/js_gui__button_panel.fal",
+      "size": 6880,
+      "sha256": "547428b8599b1af7ab95ef7be650fabd1b5152a41bcf9658066c13e6ad091257"
+    },
+    {
+      "path": "fal/js_gui__byte_input.fal",
+      "size": 4316,
+      "sha256": "07c97d43d033b4d84ba410a4884bbe63e2dfa7ec3648394c99cc5e1d7560358f"
+    },
+    {
+      "path": "fal/js_gui__dialog.fal",
+      "size": 4000,
+      "sha256": "ba05b533e20f9089a988bda310f7985e1623f6c1889c668add883b773a8d2c30"
+    },
+    {
+      "path": "fal/js_gui__empty_screen.fal",
+      "size": 1636,
+      "sha256": "386fd75f149c8f78cfa0aeba285a4703fc47c9e83473faa29af6dcc01e567946"
+    },
+    {
+      "path": "fal/js_gui__file_picker.fal",
+      "size": 2776,
+      "sha256": "6e5ccdb092ee03a5783174b2d6ca34aa7a686aaa95febd07a8f626e54a33c4e0"
+    },
+    {
+      "path": "fal/js_gui__icon.fal",
+      "size": 5900,
+      "sha256": "0f7a68a075320166438807849f9dae01fa153f0c79e074c2018311af860e87ed"
+    },
+    {
+      "path": "fal/js_gui__loading.fal",
+      "size": 1612,
+      "sha256": "099b7c5d7d4ed8d2eb67fbf0472e29f9e1fb26d274ce582ccca49e722be664f9"
+    },
+    {
+      "path": "fal/js_gui__menu.fal",
+      "size": 3880,
+      "sha256": "80e49bbdaae8d849b0b78e5d5d059715d6d97b5554d4b365dae94066ca02b4da"
+    },
+    {
+      "path": "fal/js_gui__number_input.fal",
+      "size": 3732,
+      "sha256": "31ad94afb57c46c962453acf71b19f2960a0fe8ac6aa5e58ea60d4f1ab5a45ae"
+    },
+    {
+      "path": "fal/js_gui__popup.fal",
+      "size": 3416,
+      "sha256": "76c1f11453fac16539af48ac8e7202d2c357586eb6c4557372b147461d98bb85"
+    },
+    {
+      "path": "fal/js_gui__submenu.fal",
+      "size": 3396,
+      "sha256": "5b8caba28b485ca8f4d3dc254672c58eba8922583188ac09803c89a44b309716"
+    },
+    {
+      "path": "fal/js_gui__text_box.fal",
+      "size": 3108,
+      "sha256": "9b66e4508178437709398c8672dfa885c7daae3441ed5bd6471e09a58844e260"
+    },
+    {
+      "path": "fal/js_gui__text_input.fal",
+      "size": 4744,
+      "sha256": "57f82805a5d60964ac26123c6f069f8219919fff0848180263cf916e546eca7f"
+    },
+    {
+      "path": "fal/js_gui__vi_list.fal",
+      "size": 5572,
+      "sha256": "4b0967e4b6972662434d0a974ca2656b52cce98cf5a3c0931695ff6f89e1be51"
+    },
+    {
+      "path": "fal/js_gui__widget.fal",
+      "size": 11652,
+      "sha256": "67f4e7448977780a0f5450808bb3fd193343307e05030c0e1b6421a5bcf45b88"
+    },
+    {
+      "path": "fal/js_i2c.fal",
+      "size": 7616,
+      "sha256": "d137bc94fe537b26336941676f7d13b0bd449f051905d352c46a8b413edfd88a"
+    },
+    {
+      "path": "fal/js_infrared.fal",
+      "size": 5148,
+      "sha256": "ed95558192989550c5ecaf3c6195fe17322c0d08b86aa67e6150dfd84a585166"
+    },
+    {
+      "path": "fal/js_math.fal",
+      "size": 13788,
+      "sha256": "935f4e171a32675cca366752d6d1d5d16f814ff7178610fd03e607fbbdf37019"
+    },
+    {
+      "path": "fal/js_notification.fal",
+      "size": 4904,
+      "sha256": "e0dc6f346dcd738ca30855599d19859bc15ba10ab335a2b589bbc4d3686bcc44"
+    },
+    {
+      "path": "fal/js_storage.fal",
+      "size": 24584,
+      "sha256": "ba388faf3c19891ea3fc9d465b0fa1e56539edb0b995a592c02a5bc1b442f13e"
+    },
+    {
+      "path": "firmware/flipperc5-2.0.0-alpha.13-update.tar",
+      "size": 6256640,
+      "sha256": "e0d103af7b1ca103971b1b24faad04f09449fe17b9aa0d31115e80bb413185eb"
+    },
+    {
+      "path": "firmware/flipperc5_firmware-dev-2.0.0-alpha.13.bin",
+      "size": 3801600,
+      "sha256": "718fbccc519be2ef03a02e8033b15aff8d26dd6b771e2471a34c17a30209675b"
+    },
+    {
+      "path": "sdcard/flipperc5-2.0.0-alpha.13-sdcard.zip",
+      "size": 10995892,
+      "sha256": "593e7b39406afccefc6a2e21dd1553fd2f0c889429a2a8ceead6ffb94d61b393"
+    },
+    {
+      "path": "sdk/flipperc5-2.0.0-alpha.13-sdk.zip",
+      "size": 7230965,
+      "sha256": "8688a636d5767a7bfb21c6014eed17499c9be756e2ca2a4820ce97ec8d023c39"
+    }
+  ]
+}
