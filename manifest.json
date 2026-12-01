@@ -1,7 +1,7 @@
 {
   "name": "flipperc5-release",
   "version": "2.0.0-alpha.13",
-  "generated_at": "2026-12-01T16:05:34Z",
+  "generated_at": "2026-12-01T16:06:29Z",
   "files": [
     {
       "path": "apps/Bluetooth/ble_spam.fap",
