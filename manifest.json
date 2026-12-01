@@ -1,7 +1,7 @@
 {
   "name": "flipperc5-release",
   "version": "2.0.0-alpha.13",
-  "generated_at": "2026-12-01T15:05:54Z",
+  "generated_at": "2026-12-01T15:24:38Z",
   "files": [
     {
       "path": "apps/Bluetooth/ble_spam.fap",
@@ -520,23 +520,23 @@
     },
     {
       "path": "firmware/flipperc5-2.0.0-alpha.13-update.tar",
-      "size": 6256640,
-      "sha256": "e0d103af7b1ca103971b1b24faad04f09449fe17b9aa0d31115e80bb413185eb"
+      "size": 5990400,
+      "sha256": "a2394f323fddb94f024dd1e1292b31a85ffb5992b45c4f380a6ff70e27b9bf0f"
     },
     {
-      "path": "firmware/flipperc5_firmware-dev-2.0.0-alpha.13.bin",
-      "size": 3801600,
-      "sha256": "718fbccc519be2ef03a02e8033b15aff8d26dd6b771e2471a34c17a30209675b"
+      "path": "firmware/flipperc5_firmware-release-2.0.0-alpha.13.bin",
+      "size": 3543552,
+      "sha256": "79ccb09e057540243519ad2780c68a2094b1ff12383f3836796b067bfe5b1b1e"
     },
     {
       "path": "sdcard/flipperc5-2.0.0-alpha.13-sdcard.zip",
-      "size": 10995892,
-      "sha256": "593e7b39406afccefc6a2e21dd1553fd2f0c889429a2a8ceead6ffb94d61b393"
+      "size": 4801268,
+      "sha256": "ef2aa66732f05e3fc16c03031275b63033bbb933afd454762ab043dfe26cab1c"
     },
     {
       "path": "sdk/flipperc5-2.0.0-alpha.13-sdk.zip",
-      "size": 7230965,
-      "sha256": "8688a636d5767a7bfb21c6014eed17499c9be756e2ca2a4820ce97ec8d023c39"
+      "size": 7231971,
+      "sha256": "9a97cb386cee22aa56dd496824b72d839c3b47d801c9399c98ce36d935b3ab78"
     }
   ]
 }
