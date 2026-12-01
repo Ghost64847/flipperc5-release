@@ -1,0 +1,3 @@
+2.0.0-alpha.13
+flipperc5-2.0.0-alpha.13-firmware.bin
+3543552
