@@ -101,7 +101,6 @@ ed95558192989550c5ecaf3c6195fe17322c0d08b86aa67e6150dfd84a585166  fal/js_infrare
 935f4e171a32675cca366752d6d1d5d16f814ff7178610fd03e607fbbdf37019  fal/js_math.fal
 e0dc6f346dcd738ca30855599d19859bc15ba10ab335a2b589bbc4d3686bcc44  fal/js_notification.fal
 ba388faf3c19891ea3fc9d465b0fa1e56539edb0b995a592c02a5bc1b442f13e  fal/js_storage.fal
-a2394f323fddb94f024dd1e1292b31a85ffb5992b45c4f380a6ff70e27b9bf0f  firmware/flipperc5-2.0.0-alpha.13-update.tar
-79ccb09e057540243519ad2780c68a2094b1ff12383f3836796b067bfe5b1b1e  firmware/flipperc5_firmware-release-2.0.0-alpha.13.bin
-ef2aa66732f05e3fc16c03031275b63033bbb933afd454762ab043dfe26cab1c  sdcard/flipperc5-2.0.0-alpha.13-sdcard.zip
-9a97cb386cee22aa56dd496824b72d839c3b47d801c9399c98ce36d935b3ab78  sdk/flipperc5-2.0.0-alpha.13-sdk.zip
+307b05b672a5d0b119b5c62e4b6b2a26a271dea74aa705840360a99094a82aee  firmware/flipperc5-2.0.0-alpha.13-firmware.bin
+91108737f23d4680be5dca494e558d9ac93fdb16b3f43091cd4486b0e52c47b3  sdcard/flipperc5-2.0.0-alpha.13-sdcard.zip
+2b109a422c1e6afa3f5fe77f406aa42524885a20fdb0b282cea66b3357ecbcd6  sdk/flipperc5-2.0.0-alpha.13-sdk.zip
