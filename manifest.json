@@ -1,7 +1,7 @@
 {
   "name": "flipperc5-release",
   "version": "2.0.0-beta",
-  "generated_at": "2026-12-22T16:01:37Z",
+  "generated_at": "2026-12-22T16:14:53Z",
   "files": [
     {
       "path": "apps/Bluetooth/ble_killer.fap",
